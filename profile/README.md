@@ -2,7 +2,7 @@
 
 We are the **IT YOKOTEN Team**, dedicated to researching, learning, customizing, and deploying IT systems across Mexico. 
 
-Guided by the *Yokoten* (横展) philosophy of horizontal knowledge sharing and continuous improvement, our mission is to bridge technical innovation with nationwide operational execution—adapting global and emerging solutions to fit local needs.
+Guided by the *Yokoten* (横展) philosophy of horizontal knowledge sharing and continuous improvement, our mission is to bridge technical innovation with nationwide operational execution/adapting global and emerging solutions to fit local needs.
 
 ---
 
